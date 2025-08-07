@@ -1,0 +1,14 @@
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\bin\Debug\net9.0\GeneratorGenerator.exe
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\bin\Debug\net9.0\GeneratorGenerator.deps.json
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\bin\Debug\net9.0\GeneratorGenerator.runtimeconfig.json
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\bin\Debug\net9.0\GeneratorGenerator.dll
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\bin\Debug\net9.0\GeneratorGenerator.pdb
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.AssemblyInfoInputs.cache
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.AssemblyInfo.cs
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.csproj.CoreCompileInputs.cache
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.dll
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\refint\GeneratorGenerator.dll
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.pdb
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\GeneratorGenerator.genruntimeconfig.cache
+C:\Users\goblin\source\repos\HomeLab\GeneratorGenerator\GeneratorGenerator\obj\Debug\net9.0\ref\GeneratorGenerator.dll

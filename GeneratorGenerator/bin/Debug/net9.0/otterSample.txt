@@ -1,0 +1,21 @@
+number, Length, Age
+1, smol, little one
+2, smol, old
+3, kinda big, normal
+4, kinda big, little one
+5, smol, old
+6, chonk, normal
+7, smol, normal
+8, chonk, old
+9, smol, little one
+10, chonk, old
+11, smol, little one
+12, tiny, normal
+13, chonk, normal
+14, not-so-smol, old
+15, kinda big, normal
+16, chonk, little one
+17, chonk, normal
+18, not-so-smol, little one
+19, chonk, old
+20, smol, normal

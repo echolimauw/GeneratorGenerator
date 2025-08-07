@@ -1,0 +1,18 @@
+number, Name, Eye color, Hair color, Bust
+1, Freja, hazel, chestnut, 34C
+2, Stephanie, Blue, red, 34C
+3, Xenia, gray, auburn, 34C
+4, Hanna, gray, Black, 34B
+5, Felicia, amber, chestnut, 32B
+6, Danuta, green, auburn, 32A
+7, Peggy, brown, Black, 34C
+8, Wilhelmina, violet, chestnut, 34B
+9, Genevieve, violet, auburn, 30AA
+10, Rosa, green, auburn, 34C
+11, Aino, hazel, auburn, 34B
+12, Yulia, Blue, Black, 32A
+13, Magdalena, amber, Black, 34A
+14, Alice, violet, chestnut, 30AA
+15, Zina, hazel, Black, 30AA
+16, Ingrid, brown, chestnut, 34B
+17, Hilma, hazel, red, 32C
